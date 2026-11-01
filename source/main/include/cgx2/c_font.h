@@ -1,5 +1,5 @@
-#ifndef __CGX2_C_FONT_H__
-#define __CGX2_C_FONT_H__
+#ifndef __CGX2_FONT_H__
+#define __CGX2_FONT_H__
 #include "ccore/c_target.h"
 #ifdef USE_PRAGMA_ONCE
     #pragma once
@@ -24,4 +24,4 @@ namespace ncore
     }  // namespace ngx2
 }  // namespace ncore
 
-#endif  /// __CGX2_C_FONT_H__
+#endif  /// __CGX2_FONT_H__
