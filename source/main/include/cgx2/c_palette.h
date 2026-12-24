@@ -18,7 +18,7 @@ namespace ncore
             return nullptr;
         }
 
-        const palette_t* get_palette(const palette_pack_t* palette_pack, sprite_t const* sprite)
+        inline const palette_t* get_palette(const palette_pack_t* palette_pack, sprite_t const* sprite)
         {
             switch (sprite->m_pixel_format)
             {
